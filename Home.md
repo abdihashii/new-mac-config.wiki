@@ -1,6 +1,6 @@
-##Welcome to the Mac config wiki!
+## Welcome to the Mac config wiki!
 
-###This will help you set up your new mac according to your dev environment specs
+### This will help you set up your new mac according to your dev environment specs
 
 [iTerm2 setup](https://github.com/abdihashii/new-mac-config/wiki/iTerm2-setup)
 
