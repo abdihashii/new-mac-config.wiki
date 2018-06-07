@@ -6,6 +6,6 @@
 
 [Sourabh Bajaj's Mac setup](https://github.com/abdihashii/new-mac-config/wiki/Sourabh-Bajaj's-Mac-setup)
 
-[Vim Configuration From Scratch in 2016 Marcgg.com](https://github.com/abdihashii/new-mac-config/wiki/Vim-Configuration-From-Scratch-in-2016---Marcgg.com)
+[Vim Configuration From Scratch in 2016 - Marcgg.com](https://github.com/abdihashii/new-mac-config/wiki/Vim-Configuration-From-Scratch-in-2016---Marcgg.com)
 
-[How to manage your dotfiles]()
+[How to manage your dotfiles - dimafeng]()
