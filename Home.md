@@ -8,4 +8,4 @@
 
 [Vim Configuration From Scratch in 2016 - Marcgg.com](https://github.com/abdihashii/new-mac-config/wiki/Vim-Configuration-From-Scratch-in-2016---Marcgg.com)
 
-[How to manage your dotfiles - dimafeng]()
+[How to manage your dotfiles - dimafeng](https://github.com/abdihashii/new-mac-config/wiki/How-to-Manage-Your-Dotfiles---dimafeng)
