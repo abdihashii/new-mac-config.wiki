@@ -1,0 +1,1 @@
+link [here](http://dimafeng.com/2016/10/09/dotfiles/) to [Dmitry's blog](http://dimafeng.com/) post on how to manage your dotfiles using install.sh
