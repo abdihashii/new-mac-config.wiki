@@ -1,1 +1,1 @@
-Follow this [link](http://marcgg.com/blog/2016/03/01/vimrc-example/) here for vim configuration by [Marcgg](http://marcgg.com/)
+Follow this [link](http://marcgg.com/blog/2016/03/01/vimrc-example/) for vim configuration by [Marcgg](http://marcgg.com/)
